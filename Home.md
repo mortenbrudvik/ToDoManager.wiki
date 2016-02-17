@@ -1,3 +1,3 @@
 ToDo Manager Screenshot
 
-[[https://github.com/mortenbrudvik/ToDoManager/screenshhot.png|alt=screenshot]]
+[[https://github.com/mortenbrudvik/ToDoManager/screenshot.png|alt=screenshot]]
